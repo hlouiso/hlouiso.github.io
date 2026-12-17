@@ -558,11 +558,13 @@ h2::after {
     padding-left: 0;
   }
 
-  .entry-place > span {
+  .entry-place > span,
+  .paper-venue > span {
     display: block;
   }
 
-  .entry-place .sep {
+  .entry-place .sep,
+  .paper-venue .sep {
     display: none;
   }
 
